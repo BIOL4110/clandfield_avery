@@ -4,4 +4,6 @@ Avery's coursework for BIOL 4110
 
 My first edit to my readme.
 
-My first worksheet is [here] (https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a01.ipynb)
+My first worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a01.ipynb)
+
+My second worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a02.ipynb)
