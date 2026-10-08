@@ -9,3 +9,5 @@ My first worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/m
 My second worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a02.ipynb)
 
 My third worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a03.ipynb)
+
+My fourth worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a04.ipynb)
