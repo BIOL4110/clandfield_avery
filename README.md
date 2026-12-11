@@ -13,3 +13,5 @@ My third worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/m
 My fourth worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a04.ipynb)
 
 My fifth worksheet is [here](https://github.com/BIOL4110/clandfield_avery/blob/main/worksheets/worksheet_a05.ipynb)
+
+[BIOL*4110 Final Self-Reflection](reflection.md)
